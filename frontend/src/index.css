@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- GLOBAL RESET ---------- */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: #0b0b0b;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Ubuntu, Cantarell, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ---------- FONT SMOOTHING ---------- */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- SCROLLBAR (MATCH DARK UI) ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f1f;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #dc2626;
+}
+
+/* ---------- SELECTION COLOR ---------- */
+::selection {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+/* ---------- LINK RESET ---------- */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- IMAGE FIX ---------- */
+img {
+  display: block;
+  max-width: 100%;
+}
